@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ahmed Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|d:\\ahmed task\\orderingsystemapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|solutionrelative:orderingsystemapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|d:\\ahmed task\\orderingsystemapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|solutionrelative:orderingsystemapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|d:\\ahmed task\\orderingsystemapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|solutionrelative:orderingsystemapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|d:\\ahmed task\\orderingsystemapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|solutionrelative:orderingsystemapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|d:\\ahmed task\\orderingsystemapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|solutionrelative:orderingsystemapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|d:\\ahmed task\\orderingsystemapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F589BF-DCCC-4065-B456-D7617A24CEEA}|OrderingSystemAPI\\OrderingSystemAPI.csproj|solutionrelative:orderingsystemapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Ahmed Task\\OrderingSystemAPI\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "OrderingSystemAPI\\Models\\Customer.cs",
+              "ToolTip": "D:\\Ahmed Task\\OrderingSystemAPI\\Models\\Customer.cs",
+              "RelativeToolTip": "OrderingSystemAPI\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:45:25.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Ahmed Task\\OrderingSystemAPI\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrderingSystemAPI\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Ahmed Task\\OrderingSystemAPI\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrderingSystemAPI\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:44:09.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Ahmed Task\\OrderingSystemAPI\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "OrderingSystemAPI\\Models\\Order.cs",
+              "ToolTip": "D:\\Ahmed Task\\OrderingSystemAPI\\Models\\Order.cs",
+              "RelativeToolTip": "OrderingSystemAPI\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:35:44.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Ahmed Task\\OrderingSystemAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "OrderingSystemAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Ahmed Task\\OrderingSystemAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "OrderingSystemAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:35:11.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Ahmed Task\\OrderingSystemAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "OrderingSystemAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Ahmed Task\\OrderingSystemAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "OrderingSystemAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:28:48.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Ahmed Task\\OrderingSystemAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "OrderingSystemAPI\\appsettings.json",
+              "ToolTip": "D:\\Ahmed Task\\OrderingSystemAPI\\appsettings.json",
+              "RelativeToolTip": "OrderingSystemAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-01T19:27:42.804Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

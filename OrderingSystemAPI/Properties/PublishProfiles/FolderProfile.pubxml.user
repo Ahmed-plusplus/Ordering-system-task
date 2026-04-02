@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\BMB_task\Project\OrderingSystemAPI\bin\Release\net6.0\publish\</_PublishTargetUrl>
+    <History>True|2026-04-02T12:19:52.9358772Z;True|2026-04-02T15:17:25.3800186+03:00;True|2026-04-02T15:16:40.7006820+03:00;True|2026-04-02T13:12:53.4630515+03:00;True|2026-04-02T13:06:18.3356916+03:00;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>
