@@ -1,4 +1,4 @@
-const API_BASE = 'http://127.0.0.1:5261/api';
+const API_BASE = 'http://localhost/TestOrderApi/api';
 
 async function fetchWithAuth(url, options = {}) {
   const token = localStorage.getItem('token');
